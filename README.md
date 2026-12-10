@@ -6,6 +6,7 @@ Non ricostruisce l'algoritmo e non stima il tasso di errore dell'intera piattafo
 
 - **Preregistrazione (OSF):** https://osf.io/4grmp (DOI 10.17605/OSF.IO/4GRMP), registrata il 22 ottobre 2026
 - **Autore:** Fabio Greco
+- **Risultati su H1-H3:** `docs/risultati_h1_h3.md` (10 dicembre 2026); il questionario è aperto fino al 31 gennaio 2027
 - **Stato:** ipotesi, finestre, distribuzione placebo e soglie fissate prima di guardare i dati dal 17 ottobre 2026 (con un'eccezione dichiarata nella sezione 2 della preregistrazione). I dati dell'evento si scaricano dal 2 novembre 2026; l'analisi definitiva usa i file fino al 15 novembre e si fa dal 16 novembre (vedi `docs/registro_modifiche.md`).
 
 ## Cosa è stato registrato
@@ -35,7 +36,8 @@ VintedScope/
 │   ├── preregistrazione.pdf / .md   piano registrato su OSF
 │   ├── registro_modifiche.md   modifiche e note successive alla registrazione
 │   ├── codebook_casi.md        variabili e regole per i casi documentati
-│   └── questionario.md         domande del questionario per casi e controlli
+│   ├── questionario.md         domande del questionario per casi e controlli
+│   └── risultati_h1_h3.md      risultati sul database UE, in breve
 ├── src/
 │   ├── comune.py           funzioni condivise
 │   ├── tdb/                scarica_diretto.py, carica.py, qualita.py (database UE);
