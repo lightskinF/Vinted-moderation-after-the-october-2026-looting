@@ -2,7 +2,7 @@
 
 **Non è un test.** I verdetti su H1-H3 sono quelli della finestra registrata (17-31 ottobre) in `placebo.md`; le prove di robustezza sono in `robustezza.md`. Questa tabella rende verificabili i numeri giornalieri. I periodi del riepilogo sono stati scelti dopo aver visto i dati (registro delle modifiche, note dopo l'analisi).
 
-Restrizioni account = dichiarazioni con una restrizione sull'account (chiusura o sospensione). Le quote sono calcolate sulle restrizioni account, come H2a, H2b e H3, sommando i giorni validi. Giorni esclusi: stessa regola di `placebo.py` (file assente o sotto il 60% della mediana dei 29 giorni attorno). Dati fino al 2026-11-24.
+Restrizioni account = dichiarazioni con una restrizione sull'account (chiusura o sospensione). Le quote sono calcolate sulle restrizioni account, come H2a, H2b e H3, sommando i giorni validi. Giorni esclusi: stessa regola di `placebo.py` (file assente o sotto il 60% della mediana dei 29 giorni attorno). Dati fino al 2026-12-09.
 
 ## Riepilogo per periodo
 
@@ -15,7 +15,7 @@ Restrizioni account = dichiarazioni con una restrizione sull'account (chiusura o
 | 6-17 novembre | 10 | 207.121 | 81.094 | 73,3 | 57,6 | 24,5 |
 | 18 novembre | 1 | 179.803 | 45.903 | 54,9 | 21,2 | 39,4 |
 | 19-23 novembre | 5 | 188.775 | 56.728 | 43,3 | 4,1 | 53,7 |
-| Dal 24 novembre | 1 | 210.106 | 79.637 | 57,2 | 29,9 | 41,8 |
+| Dal 24 novembre | 16 | 170.913 | 45.727 | 50,1 | 12,4 | 48,0 |
 
 ## Giorno per giorno
 
@@ -84,3 +84,18 @@ Restrizioni account = dichiarazioni con una restrizione sull'account (chiusura o
 | 2026-11-22 | 205.121 | 66.246 | 26.934 | 1.271 | 40,7 | 1,9 | 58,3 | sì |
 | 2026-11-23 | 200.075 | 65.923 | 28.098 | 4.813 | 42,6 | 7,3 | 55,5 | sì |
 | 2026-11-24 | 210.106 | 79.637 | 45.537 | 23.787 | 57,2 | 29,9 | 41,8 | sì |
+| 2026-11-25 | 192.696 | 56.425 | 28.347 | 5.790 | 50,2 | 10,3 | 47,4 | sì |
+| 2026-11-26 | 200.938 | 64.755 | 38.172 | 18.775 | 58,9 | 29,0 | 38,3 | sì |
+| 2026-11-27 | 183.373 | 57.266 | 29.660 | 14.056 | 51,8 | 24,5 | 46,0 | sì |
+| 2026-11-28 | 157.169 | 45.946 | 22.566 | 8.854 | 49,1 | 19,3 | 49,4 | sì |
+| 2026-11-29 | 182.070 | 39.754 | 17.825 | 3.509 | 44,8 | 8,8 | 54,0 | sì |
+| 2026-11-30 | 179.763 | 40.001 | 17.880 | 534 | 44,7 | 1,3 | 52,7 | sì |
+| 2026-12-01 | 149.066 | 28.516 | 13.228 | 1.112 | 46,4 | 3,9 | 51,6 | sì |
+| 2026-12-02 | 168.646 | 47.808 | 28.430 | 9.506 | 59,5 | 19,9 | 37,7 | sì |
+| 2026-12-03 | 155.658 | 39.160 | 19.069 | 839 | 48,7 | 2,1 | 47,4 | sì |
+| 2026-12-04 | 142.213 | 31.696 | 15.896 | 736 | 50,2 | 2,3 | 49,0 | sì |
+| 2026-12-05 | 161.599 | 44.179 | 20.831 | 755 | 47,2 | 1,7 | 52,5 | sì |
+| 2026-12-06 | 164.724 | 41.382 | 20.051 | 755 | 48,5 | 1,8 | 51,5 | sì |
+| 2026-12-07 | 162.867 | 37.777 | 15.694 | 655 | 41,5 | 1,7 | 56,6 | sì |
+| 2026-12-08 | 162.178 | 39.215 | 16.097 | 652 | 41,0 | 1,7 | 56,1 | sì |
+| 2026-12-09 | 161.546 | 38.121 | 17.009 | 653 | 44,6 | 1,7 | 53,2 | sì |
